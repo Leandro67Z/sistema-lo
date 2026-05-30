@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Sistema - Painel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            padding: 20px;
+        }
+
+        .cabecalho {
+            background-color: #2563eb;
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .cabecalho h2 {
+            font-size: 22px;
+        }
+
+        .botao-voltar {
+            background-color: rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .botao-voltar:hover {
+            background-color: rgba(255,255,255,0.3);
+        }
+
+        .conteudo {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .conteudo h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .cartoes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .cartao {
+            background-color: #f8fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .cartao h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .cartao p {
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cabecalho">
+        <h2>Painel de Controle</h2>
+        <a href="index.html" class="botao-voltar">← Voltar para Início</a>
+    </div>
+
+    <div class="conteudo">
+        <h3>Informações do Sistema</h3>
+        <div class="cartoes">
+            <div class="cartao">
+                <h4>Status</h4>
+                <p>Sistema funcionando perfeitamente ✅</p>
+            </div>
+            <div class="cartao">
+                <h4>Acesso</h4>
+                <p>Páginas carregadas sem erros ou permissões</p>
+            </div>
+            <div class="cartao">
+                <h4>Versão</h4>
+                <p>1.0 - Versão final testada</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
